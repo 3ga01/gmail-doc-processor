@@ -1,0 +1,82 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+.env
+.env.*.local
+coverage/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Logs
+logs
+*.log
+*.log.*
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# React
+/build
+/.pnp
+.pnp.js
+
+# Test coverage
+coverage/
+
+uploads/*
+
+
+# Misc
+.eslintcache
+.cache/
+.nyc_output/
+.next/
+out/
+storybook-static/
+
+# Optional: Mac system files
+.AppleDouble
+.LSOverride
+
+# Optional: Windows system files
+ehthumbs.db
+Desktop.ini
+
+# Optional: Linux trash
+.Trash-*
+
+# Optional: Ignore local dev scripts/config
+scripts/local/
+config/local/
+
+# Optional: Ignore files created by Visual Studio Code Live Server
+*.tmp
+
+# Optional: Firebase cache files
+.firebase/
+
+# Optional: Ignore Docker files if present
+docker-compose.override.yml
+
+# Optional: Ignore local SSL certs
+certs/
+
+# Optional: Ignore uploads if handled elsewhere
+uploads/
+public/uploads/
+
+# Optional: Ignore custom build artifacts
+custom-build/
